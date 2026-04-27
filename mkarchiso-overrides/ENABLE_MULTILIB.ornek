@@ -1,0 +1,5 @@
+# multilib istiyorsanız bu dosyayı kopyalayın:
+#   cp ENABLE_MULTILIB.ornek ENABLE_MULTILIB
+# (İçerik önemli değil; dosyanın varlığı yeterli.)
+#
+# Alternatif: SAID_MULTILIB=1 ./scripts/profil-releng-birlestir.sh

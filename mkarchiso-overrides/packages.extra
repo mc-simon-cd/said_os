@@ -1,0 +1,37 @@
+# Said OS — releng packages.x86_64 listesine eklenecekler (masaüstü / dağıtım)
+# Not: releng zaten syslinux, mkinitcpio-archiso vb. içerir.
+
+plasma-desktop
+plasma-nm
+networkmanager
+plasma-workspace-wallpapers
+breeze-gtk
+sddm
+konsole
+dolphin
+ark
+spectacle
+gwenview
+kwrite
+kcalc
+partitionmanager
+power-profiles-daemon
+pipewire
+pipewire-alsa
+pipewire-pulse
+wireplumber
+noto-fonts
+packagekit-qt6
+flatpak
+discover
+firewalld
+apparmor
+calamares
+xdg-user-dirs
+bluez
+bluedevil
+firefox
+thunderbird
+vlc
+sweeper
+plasma-systemmonitor

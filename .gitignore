@@ -1,0 +1,11 @@
+# ISO üretim çıktıları (büyük dosyalar)
+out/
+work/
+
+# Geçici dosyalar
+*.iso
+*.img
+*.log
+
+# mkarchiso-said/ profili dinamik olarak oluşturulur — takip edilmesi gerekmez
+mkarchiso-said/

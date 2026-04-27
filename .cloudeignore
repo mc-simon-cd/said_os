@@ -1,0 +1,38 @@
+# Said OS — bağlam / indeks dışı bırakılacak yollar (gitignore tarzı)
+# Amaç: büyük ikililer, üretim çöplüğü ve geçici çalışma dizinlerinin asistan bağlamına sokulmaması.
+
+# ISO ve imaj çıktıları
+out/
+*.iso
+*.img
+
+# mkarchiso çalışma ağacı
+/tmp/archiso-said-work/
+archiso-work/
+**/archiso-work/
+
+# Genel geçici
+*.tmp
+*.temp
+*.log
+*.swp
+*~
+
+# Önbellek / yapı
+.cache/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+build/
+
+# Yedek ve arşiv (isteğe bağlı; küçük projede genelde gerekmez)
+*.bak
+*.tar
+*.tar.gz
+*.zip
+*.zst
+
+# Editör / OS
+.DS_Store
+Thumbs.db

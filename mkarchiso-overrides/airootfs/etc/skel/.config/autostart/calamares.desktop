@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Said OS Kurulumu
+Name[en]=Install Said OS
+Exec=sudo -E /usr/bin/calamares
+Icon=calamares
+Terminal=false
+Categories=System;
+X-GNOME-Autostart-enabled=true

@@ -1,0 +1,9 @@
+# Said OS — önerilen Flatpak uygulamaları (kimlik: flatpak install flathub <satır>)
+# Boş veya # ile başlayan satırlar yoksayılacak şekilde betik yazılabilir.
+
+# org.mozilla.firefox (native eklendi)
+# org.mozilla.Thunderbird (native eklendi)
+# org.videolan.VLC (native eklendi)
+org.flameshot.Flameshot
+org.kde.kalendar
+org.libretro.RetroArch
